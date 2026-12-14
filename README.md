@@ -2,7 +2,7 @@
 
 Researcher at the Technical University of Munich working on optimization, dynamical systems, variational inequalities, and learning in games.
 
-For publications, thesis topics, teaching, CV, and current updates, please see my academic website:
+For publications, teaching, CV, and current updates, please see my academic website:
 
 **https://phierhager.github.io**
 
